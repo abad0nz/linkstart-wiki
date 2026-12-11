@@ -1005,9 +1005,9 @@ main [hidden]{display:none!important}
 
 <div id="toast" role="status" aria-live="polite"><b>System message</b><p id="toastp">Código copiado.</p></div>
 
-<script src="dados-trello.js"></script>
-<script src="comunidade.js"></script>
-<script src="conta.js"></script>
+<script src="dados-trello.js?v=024fcbf9"></script>
+<script src="comunidade.js?v=62ad68da"></script>
+<script src="conta.js?v=2d76af05"></script>
 <script>
 {
 const $=id=>document.getElementById(id);
@@ -3293,7 +3293,7 @@ renderMb();renderCt();
 })();
 }
 </script>
-<script src="idiomas.js"></script>
+<script src="idiomas.js?v=0cd574a0"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {
@@ -3333,7 +3333,7 @@ const mo=new MutationObserver(ms=>{if(L==='pt')return;const ts=new Set();for(con
 const run=f=>{mo.disconnect();f();mo.takeRecords();mo.observe(document.body,{childList:true,subtree:true})};
 const box=document.getElementById('lang'),bt=document.getElementById('langb'),mn=document.getElementById('langm');
 function setLang(l,save){
- if(!D[l]&&l!=='pt')l='pt';L=l;
+ if(!D[l]&&l!=='pt')l=D.en?'en':'pt';L=l;
  if(save)try{localStorage.setItem('ls-idioma',l)}catch(_){}
  document.documentElement.lang={pt:'pt-BR',en:'en',es:'es'}[l];
  document.getElementById('langc').textContent=l.toUpperCase();
