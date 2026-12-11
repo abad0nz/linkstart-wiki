@@ -66,6 +66,7 @@ button{font-family:inherit}
 .mm{position:absolute;left:0;top:calc(100% + 14px);width:310px;display:none;gap:2px;padding:7px;border-radius:14px;border:1px solid var(--line);background:rgba(18,29,52,.99);box-shadow:0 14px 34px rgba(4,9,20,.6)}.g.open .mm{display:grid}
 .mm a{display:grid;gap:1px;padding:9px 13px;border-radius:10px;color:var(--ink);text-decoration:none}.mm a:hover{background:var(--s3)}.mm b{font-weight:600;font-size:16px}.mm small{font-size:13px;line-height:1.35;color:var(--mut)}.mm a.on{background:var(--acc);color:#fff}.mm a.on small{color:#e3ecff}
 .menub{display:none;flex:none;align-items:center;gap:8px;height:44px;padding:0 16px;border:0;border-radius:99px;background:var(--acc);color:#fff;font:600 15px "Saira",sans-serif;cursor:pointer}
+.tabs>a.jgm{background:#1b7d43;color:#fff}@media(min-width:1181px){.tabs>a.jgm{display:none}}
 @media(max-width:1180px){.menub{display:flex}#q{flex:1!important}
 .tabs{display:none;position:absolute;left:0;right:0;top:calc(100% + 8px);max-height:calc(100dvh - 92px);overflow-y:auto;padding:14px;border-radius:14px;border:1px solid var(--line);background:rgba(15,24,43,.995);box-shadow:0 18px 44px rgba(4,9,20,.7)}.tabs.open{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px;align-items:start}
 .tabs>a{grid-column:1/-1}.tabs>a.dir{display:none}.gb,.g.has .gb{height:28px;padding:0 6px;background:none!important;color:var(--h);font-weight:700;pointer-events:none}.gb svg{display:none}
@@ -138,7 +139,7 @@ button{font-family:inherit}
 .hero p{margin:10px 0 0;max-width:48ch;font-size:17px;color:#eceef2;text-shadow:0 1px 8px rgba(0,0,0,.6)}
 .cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .btn{display:inline-grid;place-items:center;height:48px;padding:0 26px;border-radius:99px;font:600 16px "Saira",sans-serif;text-decoration:none;border:0;cursor:pointer;background:var(--dark);color:#fff;transition:transform .15s,box-shadow .2s}
-.btn.o{background:var(--acc)}
+.btn.o{background:var(--acc)}.btn.jg{display:inline-flex;align-items:center;gap:9px;background:#1b7d43}
 .btn:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(0,0,0,.25)}
 .btn:active{transform:scale(.97)}
 .float{animation:bob 7s ease-in-out infinite}
@@ -620,7 +621,7 @@ main [hidden]{display:none!important}
    <span class="tag">Fan wiki · não oficial</span>
    <div class="h1w"><span class="glow" aria-hidden="true">LINK START!</span><h1>LINK START!</h1></div>
    <p>Guia feito por fãs do RPG de mundo aberto do Roblox: suba os andares, domine as Sword Skills e não perca suas três vidas.</p>
-   <div class="cta"><a class="btn o" href="#bestiario">Abrir o Bestiário</a><a class="btn" href="#inicio">Começar a jogar</a></div>
+   <div class="cta"><a class="btn jg" href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 3.5v17a1 1 0 0 0 1.5.9l14-8.5a1 1 0 0 0 0-1.8l-14-8.5A1 1 0 0 0 6 3.5z"/></svg><span>Jogar no Roblox</span></a><a class="btn o" href="#bestiario">Abrir o Bestiário</a><a class="btn" href="#inicio">Guia para começar</a></div>
    <div class="facts"><div style="--i:0"><b>Beta</b><span>versão atual</span></div><div style="--i:1"><b>4 andares</b><span>no bestiário do jogo</span></div><div style="--i:2"><b>3 vidas</b><span>por personagem</span></div><div style="--i:3"><b>24</b><span>jogadores/servidor</span></div></div>
   </div>
  </div>
@@ -988,7 +989,7 @@ main [hidden]{display:none!important}
 </section>
 
 <nav id="pn" aria-label="Páginas"></nav>
-<footer><p><b>LINK START! Fan Wiki</b> é feita por fãs, sem ligação com os criadores do jogo ou com o Roblox. Imagens das criaturas, raças e familiares: <a href="https://linkstart.fandom.com/wiki/LinkStart_Wiki">LinkStart Wiki (Fandom)</a>, licença CC BY-SA. As outras ilustrações são desta wiki. Informações da beta de dezembro de 2026, de prints do jogo e destas fontes: <a href="https://trello.com/b/RXPuVmHp/link-start-fan-made">Trello Link Start [Fan Made]</a> · <a href="https://linkstart.wiki/">linkstart.wiki</a> · <a href="https://link-start-game.wiki/">link-start-game.wiki</a> · <a href="https://www.treyexgaming.com/roblox-link-start-beginner-guide/">Treyex Gaming</a> · <a href="https://grindnstrat.com/link-start-weapon-tier-list/">Grind n Strat</a> · <a href="https://bloxidex.com/games/link-start/">Bloxidex</a></p></footer>
+<footer><p><a href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener">Jogar no Roblox</a></p><p><b>LINK START! Fan Wiki</b> é feita por fãs, sem ligação com os criadores do jogo ou com o Roblox. Imagens das criaturas, raças e familiares: <a href="https://linkstart.fandom.com/wiki/LinkStart_Wiki">LinkStart Wiki (Fandom)</a>, licença CC BY-SA. As outras ilustrações são desta wiki. Informações da beta de dezembro de 2026, de prints do jogo e destas fontes: <a href="https://trello.com/b/RXPuVmHp/link-start-fan-made">Trello Link Start [Fan Made]</a> · <a href="https://linkstart.wiki/">linkstart.wiki</a> · <a href="https://link-start-game.wiki/">link-start-game.wiki</a> · <a href="https://www.treyexgaming.com/roblox-link-start-beginner-guide/">Treyex Gaming</a> · <a href="https://grindnstrat.com/link-start-weapon-tier-list/">Grind n Strat</a> · <a href="https://bloxidex.com/games/link-start/">Bloxidex</a></p></footer>
 </main>
 
 <dialog id="pk" aria-labelledby="pkt" tabindex="-1">
@@ -3014,7 +3015,7 @@ const icoOf=id=>$(id).querySelector('.wh .ic').innerHTML;
 const artOf=a=>a.map(n=>`<img src="img/${n}.webp" alt="" loading="lazy" decoding="async"${n.startsWith('r_')?' class="pic"':''}>`).join('');
 const CHEV='<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
 /* menu do topo */
-$('tabs').innerHTML='<a href="#topo">Início</a>'+PAG.map(g=>`<div class="g" data-g="${g.g}"><button type="button" class="gb" aria-expanded="false"><span>${g.n}</span>${CHEV}</button><div class="mm">${g.p.map(([id,n,d])=>`<a href="#${id}"><b>${n}</b><small>${d}</small></a>`).join('')}${g.g==='guia'?'<a href="#pesca"><b>Pesca</b><small>Peixes, sorte e Cardinal Heart</small></a>':''}</div></div>`).join('')+'<a href="#codigos" class="dir">Códigos</a>';
+$('tabs').innerHTML='<a href="#topo">Início</a>'+PAG.map(g=>`<div class="g" data-g="${g.g}"><button type="button" class="gb" aria-expanded="false"><span>${g.n}</span>${CHEV}</button><div class="mm">${g.p.map(([id,n,d])=>`<a href="#${id}"><b>${n}</b><small>${d}</small></a>`).join('')}${g.g==='guia'?'<a href="#pesca"><b>Pesca</b><small>Peixes, sorte e Cardinal Heart</small></a>':''}</div></div>`).join('')+'<a href="#codigos" class="dir">Códigos</a><a class="jgm" href="https://www.roblox.com/games/126607615038559/Link-Start" target="_blank" rel="noopener">Jogar no Roblox</a>';
 /* cabeçalho ilustrado de cada página */
 for(const g of PAG)for(const[id,,,a]of g.p){const s=$(id);s.dataset.g=g.g;s.querySelector('.wh').insertAdjacentHTML('beforeend',`<span class="wa" aria-hidden="true">${artOf(a)}</span>`)}
 /* tela inicial */
@@ -3293,7 +3294,7 @@ renderMb();renderCt();
 })();
 }
 </script>
-<script src="idiomas.js?v=0cd574a0"></script>
+<script src="idiomas.js?v=81e13101"></script>
 <script>
 /* ===== idiomas: o português é o texto original; inglês e espanhol trocam os textos na hora, inclusive o que os scripts desenham depois ===== */
 {

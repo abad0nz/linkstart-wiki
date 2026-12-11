@@ -1,6 +1,8 @@
 /* Traduções da wiki. Cada linha: [português (original), inglês, espanhol].
    Linhas com tags (<b>, <kbd>, <a>) trocam o parágrafo inteiro e precisam do HTML igualzinho ao da página. */
 const TXT=[
+ [`Jogar no Roblox`,`Play on Roblox`,`Jugar en Roblox`],
+ [`Guia para começar`,`Beginner guide`,`Guía para empezar`],
  [`O jogo só diz que é uma arma. Pelo desenho parece uma espada, mas o tipo ainda não foi confirmado.`,`The game only says it is a weapon. It looks like a sword, but the type is not confirmed yet.`,`El juego solo dice que es un arma. Por el dibujo parece una espada, pero el tipo aún no está confirmado.`],
  [`O jogo não tem nível máximo, então você pode somar quantos pontos quiser. Cada atributo vai até 75. Para chegar a 100, o personagem precisa do traço dele.`,`The game has no max level, so you can add as many points as you like. Each attribute goes up to 75. To reach 100, your character needs the matching trait.`,`El juego no tiene nivel máximo, así que puedes sumar los puntos que quieras. Cada atributo llega a 75. Para llegar a 100, tu personaje necesita el rasgo correspondiente.`],
  [`pontos usados`,`points used`,`puntos usados`],
